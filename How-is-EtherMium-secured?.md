@@ -9,7 +9,8 @@ The smart contract is, in other words, a program that stores user balances and p
 The only function in the smart contract that can move funds from one user to another is the trade() function and it requires 2 orders (one from the buyer of a token and one from the seller of the token), both requests must be signed by the respective balance owners using their wallet. The trade() function will also check to see whether the users have enough balance to trade and whether the prices match.
 
 
-```javascript    function trade(
+```javascript    
+function trade(
         uint8[2] v,
         bytes32[4] rs,
         uint256[8] tradeValues,
