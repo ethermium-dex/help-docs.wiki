@@ -14,13 +14,3 @@ Enter your Wallet Address and your Private Key and click the IMPORT WALLET butto
 
 That's it! You're ready to start trading trustlessly on EtherMium.com!
 
-Check out the below guides for instructions on connecting external wallets
-
-Connecting your Metamask Wallet
-Connecting your Ledger Wallet
- 
-Want to know more?
-
-Deposit funds to EtherMium.com
-Placing an order
-Withdrawing funds from EtherMium.com
