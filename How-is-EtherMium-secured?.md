@@ -10,7 +10,7 @@ The only function in the smart contract that can move funds from one user to ano
 
 
 ```javascript    
-function trade(
+    function trade(
         uint8[2] v,
         bytes32[4] rs,
         uint256[8] tradeValues,
