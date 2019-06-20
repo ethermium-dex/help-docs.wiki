@@ -1,0 +1,1 @@
+A decentralized exchange is an exchange that does not store customers’ funds in custody, therefore there is no single point of failure. Meaning that your funds cannot be affected by regulation, government intervention or hackers. As long as you keep your private keys safe, nobody can access your funds.
