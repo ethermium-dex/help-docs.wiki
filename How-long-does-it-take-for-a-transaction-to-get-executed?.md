@@ -1,0 +1,1 @@
+Your transaction is executed immediately, however it may take several minutes for the trade to appear on the blockchain. You will see your new balance instantly, to withdraw however, you will need to wait until the trade is recorded on the blockchain.
