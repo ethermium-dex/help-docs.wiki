@@ -1,0 +1,1 @@
+EtherMium.com is a trustless system. Your payment is coded into the smart contract. We cannot stop the contract from paying you the commission. Read the contract.
