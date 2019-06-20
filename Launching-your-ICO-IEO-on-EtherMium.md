@@ -11,10 +11,10 @@ Deposit tokens to EtherMium
 On the announced date and time place a sell order with the announced price and quantity
 If you are providing bonuses for the early investors, place several sell orders with respective quantities and prices. For example, if you are launching a token with a total supply of 1000 tokens at the price of 1 ETH per token and you wish to offer a bonus of 30% for the first 100 tokens, 20% for the second 100 tokens and 10% for the third 100 tokens. Then you should place 4 sell orders as follows:
 
-Sell 100 tokens @ 0.7 ETH
-Sell 100 tokens @ 0.8 ETH
-Sell 100 tokens @ 0.9 ETH
-Sell 700 tokens @ 1.0 ETH
+* Sell 100 tokens @ 0.7 ETH
+* Sell 100 tokens @ 0.8 ETH
+* Sell 100 tokens @ 0.9 ETH
+* Sell 700 tokens @ 1.0 ETH
 
 Your lowest priced order executes first (Order 1), followed by the second and so on.
 
