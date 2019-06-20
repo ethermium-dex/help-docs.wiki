@@ -1,0 +1,3 @@
+All tokens are automatically listed upon creation! You do not need to do anything in order to start trading. Simply search for your token in the Search bar.
+
+The search results page is designed to show the most traded tokens at the top. If there are multiple tokens with the same name as yours, perform several trades to highlight your token at the top of the search results. This way visitors will know that your token is active and trading and will be able to find it faster.
