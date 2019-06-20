@@ -1,0 +1,1 @@
+You. EtherMium.com is a decentralized, non-discriminatory platform. Anyone can add tokens to the exchange so make sure you verify that you are trading the correct token. Check the address of the token with the token owner. Also use resources like https://ethplorer.io/ to check the correctness of the token address.
