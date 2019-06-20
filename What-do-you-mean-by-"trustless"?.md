@@ -1,0 +1,1 @@
+Trustless means that there is no trust involved. You do not need to trust us or the person you are trading with because there is no risk involved. All the transactions are governed by smart contracts that work in a preprogrammed fashion and are designed to keep your funds safe. The security of your transactions is ensured by the Ethereum network.
