@@ -8,7 +8,7 @@ Affiliates are stored on a separate contract. If at some point we decide to upda
 
 Affiliates are paid immediately. The payout is embedded in the trade function of the core smart contract. Meaning that the affiliate is paid at the same time as the trade is being processed. The affiliate commission is instantly available in the affiliate balance on ETHERMIUM and can be immediately withdrawn. 
 
-Affiliates are paid in CRYPTO. Not only do you benefit from the 25% commission from all trading fees of your referrals, but you also benefit from the potential rise in the price of ETH and tokens.
+Affiliates are paid in CRYPTO. Not only do you benefit from the 50% commission from all trading fees of your referrals, but you also benefit from the potential rise in the price of ETH and tokens.
 
 Affiliates are paid both in ETH and in Tokens. You receive the affiliate commission from the token bought by your referral. So for example, if your referral sells a token and receives ETH for it, your commission is paid in ETH. If the referral buys a token, you receive the commission in the purchased token. This way you are positively selecting the bough tokens that could increase in value exponentially after some time.
 
